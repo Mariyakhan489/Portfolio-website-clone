@@ -1,0 +1,54 @@
+body {
+  background: #f5f5f5;
+}
+
+.contact-card {
+  background: #fff;
+}
+.info-box {
+  background-color: #1f1f1f; 
+}
+
+.info-item i {
+  font-size: 18px;
+  color: #ffffff;
+}
+
+.info-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 14px;
+}
+
+.form-control {
+  border-radius: 0;
+  box-shadow: none;
+}
+
+.form-control:focus {
+  box-shadow: none;
+  border-color: #000;
+}
+
+.form-label {
+  font-size: 13px;
+  color: #6c757d;
+}
+/* footer */
+
+.footer {
+  border-top: 1px solid #e5e5e5;
+  background: #fff;
+}
+
+.footer-links a {
+  text-decoration: none;
+  color: #555;
+  font-size: 14px;
+  margin: 0 8px;
+}
+
+.footer-links a:hover {
+  color: #000;
+}
